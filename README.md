@@ -6,7 +6,7 @@
 
 **Быстрое, красивое и бесплатное десктопное приложение для фанатов НХЛ**
 
-[![Версия](https://img.shields.io/badge/версия-1.4.3-blue?style=for-the-badge)](https://github.com/Praxideke/nhl-dashboard/releases)
+[![Версия](https://img.shields.io/badge/версия-1.4.6-blue?style=for-the-badge)](https://github.com/Praxideke/nhl-dashboard/releases)
 [![Платформа](https://img.shields.io/badge/платформа-Windows-0078D6?style=for-the-badge&logo=windows)](https://github.com/Praxideke/nhl-dashboard/releases)
 [![Лицензия](https://img.shields.io/badge/лицензия-MIT-green?style=for-the-badge)](LICENSE)
 [![GitHub Stars](https://img.shields.io/github/stars/Praxideke/nhl-dashboard?style=for-the-badge&color=yellow)](https://github.com/Praxideke/nhl-dashboard/stargazers)
